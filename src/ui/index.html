@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Alai Music</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+  <div id="wall"></div>
+  <div id="veil"></div>
+
+  <div id="app">
+    <div id="drag"></div>
+
+    <aside id="side" class="glass">
+      <div class="brand"><span class="logo"><i></i><i></i><i></i><i></i></span><b>Alai</b><small>music</small></div>
+      <nav id="nav"></nav>
+      <button id="account" class="chip"></button>
+    </aside>
+
+    <main id="main">
+      <form id="search" class="glass pill" autocomplete="off">
+        <span data-icon="search"></span>
+        <input id="q" placeholder="Paattu, artist, movie... illa YouTube link paste pannunga  (Enter)">
+      </form>
+      <section id="view"></section>
+    </main>
+
+    <aside id="now" class="glass">
+      <div id="slot"></div>
+      <div class="now-meta">
+        <h3 id="nowTitle">Innum paattu select pannala</h3>
+        <p id="nowArtist">Oru paattu click pannunga</p>
+      </div>
+      <div class="queue-head"><span>Up next</span><span id="queueCount"></span></div>
+      <div id="queue"></div>
+    </aside>
+
+    <footer id="bar" class="glass">
+      <div class="bar-left">
+        <img id="barThumb" alt="">
+        <div><b id="barTitle">Alai Music</b><span id="barArtist"></span></div>
+        <button class="icon" id="fav" title="App favourites-la save"></button>
+        <button class="icon" id="like" title="YouTube-la like"></button>
+      </div>
+      <div class="bar-mid">
+        <div class="controls">
+          <button class="icon" id="shuffle" title="Shuffle"></button>
+          <button class="neo" id="prev" title="Previous (Ctrl+Left)"></button>
+          <button class="neo big" id="play" title="Play / Pause (Space)"></button>
+          <button class="neo" id="next" title="Next (Ctrl+Right)"></button>
+          <button class="icon" id="repeat" title="Repeat"></button>
+        </div>
+        <div class="seek">
+          <span id="cur">0:00</span>
+          <input type="range" id="seek" min="0" max="1000" value="0">
+          <span id="dur">0:00</span>
+        </div>
+      </div>
+      <div class="bar-right">
+        <span id="fadeBadge">Fading</span>
+        <span data-icon="volume"></span>
+        <input type="range" id="vol" min="0" max="100" value="80">
+        <button class="icon" id="themeBtn" title="Dark / Light"></button>
+        <button class="icon" id="theater" title="Big video"></button>
+        <button class="icon" id="mini" title="Mini player"></button>
+      </div>
+    </footer>
+  </div>
+
+  <div id="stage">
+    <div class="deck" id="deckA"><div></div></div>
+    <div class="deck" id="deckB"><div></div></div>
+    <div id="stageIdle"><span class="logo large"><i></i><i></i><i></i><i></i></span></div>
+  </div>
+
+  <div id="toasts"></div>
+
+  <script src="engine.js"></script>
+  <script src="wallpapers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

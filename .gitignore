@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+alai-data.json*
+client_secret*.json
+*credentials*.json
+.env*

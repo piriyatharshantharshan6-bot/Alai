@@ -1,0 +1,52 @@
+{
+  "name": "alai-music",
+  "productName": "Alai Music",
+  "version": "1.0.2",
+  "description": "Personal YouTube music player for Windows",
+  "author": "Personal",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/engine.test.js",
+    "dist": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "local.alai.music",
+    "productName": "Alai Music",
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "en-US",
+      "ta"
+    ],
+    "afterPack": "scripts/after-pack.js",
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Alai Music",
+      "artifactName": "AlaiMusic-Setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "AlaiMusic-Portable.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "resedit": "^3.1.1"
+  }
+}
